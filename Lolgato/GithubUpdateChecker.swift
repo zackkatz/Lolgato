@@ -3,7 +3,7 @@ import Foundation
 import os
 
 class GitHubUpdateChecker {
-    let owner = "raine"
+    let owner = "zackkatz"
     let repo = "lolgato"
     let currentVersion: String
     let logger = Logger(subsystem: Bundle.main.bundleIdentifier!, category: "GitHubUpdateChecker")

@@ -115,6 +115,8 @@ struct GeneralSettingsView: View {
             settingRow(label: "Version:") {
                 Text(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "Unknown")
                     .textSelection(.enabled)
+            } caption: {
+                Text("Built from zackkatz/Lolgato, a fork of raine/Lolgato.")
             }
 
             Spacer()
